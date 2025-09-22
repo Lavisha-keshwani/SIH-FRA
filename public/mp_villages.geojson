@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "mp_villages",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "village": "Village_1" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 75.2, 23.2 ], [ 75.4, 23.2 ], [ 75.4, 23.4 ], [ 75.2, 23.4 ], [ 75.2, 23.2 ] ] ] } },
+{ "type": "Feature", "properties": { "village": "Village_2" }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 76.2, 22.2 ], [ 76.4, 22.2 ], [ 76.4, 22.4 ], [ 76.2, 22.4 ], [ 76.2, 22.2 ] ] ] } }
+]
+}

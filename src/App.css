@@ -1,0 +1,10 @@
+body { background:#f8f9fa; font-family: 'Segoe UI', Roboto, Arial; }
+.header { padding: 10px 0; }
+.map-fullscreen {
+  position: fixed;
+  top:0; left:0; right:0; bottom:0;
+  z-index: 9999;
+  background:white;
+}
+.leaflet-container { height: 100%; width: 100%; }
+.stats-grid { margin-bottom: 1rem; }
